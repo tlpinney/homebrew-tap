@@ -4,8 +4,8 @@ class Runbare < Formula
   version "0.1.7"
   license any_of: ["MIT", "Apache-2.0"]
 
-  # On macOS (Apple Silicon), all binaries are signed with the maintainer's
-  # Developer ID Application certificate. SHA-256s match the release SHA256SUMS.
+  # On macOS (Apple Silicon), all binaries are signed with the maintainer's Developer ID
+  # and notarized by Apple. SHA-256s match the release's maintainer-signed SHA256SUMS.
   on_macos do
     on_arm do
       url "https://github.com/tlpinney/runbare/releases/download/v0.1.7/runbare-darwin-arm64.tar.gz"
