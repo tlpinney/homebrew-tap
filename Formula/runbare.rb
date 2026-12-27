@@ -1,26 +1,26 @@
 class Runbare < Formula
   desc "Bare-metal LLM micro-VM runtime for Apple Silicon (Metal/HVF) and Linux (/dev/kvm)"
   homepage "https://github.com/tlpinney/runbare"
-  version "0.1.16"
+  version "0.1.19"
   license any_of: ["MIT", "Apache-2.0"]
 
   # On macOS (Apple Silicon), all binaries are signed with the maintainer's Developer ID
   # and notarized by Apple. SHA-256s match the release's maintainer-signed SHA256SUMS.
   on_macos do
     on_arm do
-      url "https://github.com/tlpinney/runbare/releases/download/v0.1.16/runbare-darwin-arm64.tar.gz"
-      sha256 "d314df8d8b5594d723d749966861d81a646ac39f76b138e9840f5ad67e038073"
+      url "https://github.com/tlpinney/runbare/releases/download/v0.1.19/runbare-darwin-arm64.tar.gz"
+      sha256 "2d15caf21e6f5ed207b878254e574c6cc71eb3163f2f539e37aedcadc3086559"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tlpinney/runbare/releases/download/v0.1.16/runbare-linux-arm64.tar.gz"
-      sha256 "1a1711f53c8097ee466592076038b0cb5bc173d2b803d7386f3c02444251cc37"
+      url "https://github.com/tlpinney/runbare/releases/download/v0.1.19/runbare-linux-arm64.tar.gz"
+      sha256 "cc7a9ce4a02f497e916e1e4ed103e03d88dba7e76ee92b215c62ae2edff19801"
     end
     on_intel do
-      url "https://github.com/tlpinney/runbare/releases/download/v0.1.16/runbare-linux-amd64.tar.gz"
-      sha256 "f76f555d39327e0cd455448986005b28e089bec2f338a6d52c04a7e4a097aa98"
+      url "https://github.com/tlpinney/runbare/releases/download/v0.1.19/runbare-linux-amd64.tar.gz"
+      sha256 "9fc7f8ee57c6d8fcdbf093fcc1104fae0c45f339eb9d2663b8d8ac8c78f7248e"
     end
   end
 
@@ -33,7 +33,7 @@ class Runbare < Formula
     bin.install "bare"
     runtime_dir = libexec/"runbare"
     runtime_dir.mkpath
-    %w[bared bare-shim-hvf bare-shim-inkling2 bare-shim-kvm].each do |helper|
+    %w[bared bare-shim-hvf bare-shim-gguf bare-shim-kvm].each do |helper|
       runtime_dir.install helper if File.exist?(helper)
     end
     generate_completions_from_executable(bin/"bare", "completions")
