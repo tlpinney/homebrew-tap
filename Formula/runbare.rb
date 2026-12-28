@@ -1,8 +1,13 @@
 class Runbare < Formula
-  desc "Bare-metal LLM micro-VM runtime for Apple Silicon (Metal/HVF) and Linux (/dev/kvm)"
+  desc "Small, open-source model server for Macs and NVIDIA GPUs"
   homepage "https://github.com/tlpinney/runbare"
   version "0.1.20"
   license any_of: ["MIT", "Apache-2.0"]
+
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
 
   # On macOS (Apple Silicon), all binaries are signed with the maintainer's Developer ID
   # and notarized by Apple. SHA-256s match the release's maintainer-signed SHA256SUMS.
@@ -22,11 +27,6 @@ class Runbare < Formula
       url "https://github.com/tlpinney/runbare/releases/download/v0.1.20/runbare-linux-amd64.tar.gz"
       sha256 "6f8c0e9afd1447c47ec5bc89fea0d300e9a277afa83b208151cd2426b3631794"
     end
-  end
-
-  livecheck do
-    url :stable
-    strategy :github_latest
   end
 
   def install
