@@ -1,7 +1,7 @@
 class Runbare < Formula
   desc "Small, open-source model server for Macs and NVIDIA GPUs"
   homepage "https://github.com/tlpinney/runbare"
-  version "0.1.20"
+  version "0.1.21"
   license any_of: ["MIT", "Apache-2.0"]
 
   livecheck do
@@ -13,19 +13,19 @@ class Runbare < Formula
   # and notarized by Apple. SHA-256s match the release's maintainer-signed SHA256SUMS.
   on_macos do
     on_arm do
-      url "https://github.com/tlpinney/runbare/releases/download/v0.1.20/runbare-darwin-arm64.tar.gz"
-      sha256 "ec7406f38e3d7f21d87ee402711a61fef7da0b12fdc970d4d5bcb8158e7f349c"
+      url "https://github.com/tlpinney/runbare/releases/download/v0.1.21/runbare-darwin-arm64.tar.gz"
+      sha256 "d04a92efbfd547e404beeccce15f6c74c94dd37ebf2249fb254dc06b26b7aee1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tlpinney/runbare/releases/download/v0.1.20/runbare-linux-arm64.tar.gz"
-      sha256 "0ea5b24bae11ec53f8eeacdd8b64a780141a9934ab850d1913945259c59bf52d"
+      url "https://github.com/tlpinney/runbare/releases/download/v0.1.21/runbare-linux-arm64.tar.gz"
+      sha256 "88acb1b210ced6c2bcc14990850b68da6c9d0bd17d82bd6893d39eaa590dec18"
     end
     on_intel do
-      url "https://github.com/tlpinney/runbare/releases/download/v0.1.20/runbare-linux-amd64.tar.gz"
-      sha256 "6f8c0e9afd1447c47ec5bc89fea0d300e9a277afa83b208151cd2426b3631794"
+      url "https://github.com/tlpinney/runbare/releases/download/v0.1.21/runbare-linux-amd64.tar.gz"
+      sha256 "87ca32d2fcd7a3a0f899d4e4d3c155fd5eac3cad15f82f37b5bee58ae3df6f01"
     end
   end
 
