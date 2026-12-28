@@ -1,26 +1,26 @@
 class Runbare < Formula
   desc "Bare-metal LLM micro-VM runtime for Apple Silicon (Metal/HVF) and Linux (/dev/kvm)"
   homepage "https://github.com/tlpinney/runbare"
-  version "0.1.19"
+  version "0.1.20"
   license any_of: ["MIT", "Apache-2.0"]
 
   # On macOS (Apple Silicon), all binaries are signed with the maintainer's Developer ID
   # and notarized by Apple. SHA-256s match the release's maintainer-signed SHA256SUMS.
   on_macos do
     on_arm do
-      url "https://github.com/tlpinney/runbare/releases/download/v0.1.19/runbare-darwin-arm64.tar.gz"
-      sha256 "2d15caf21e6f5ed207b878254e574c6cc71eb3163f2f539e37aedcadc3086559"
+      url "https://github.com/tlpinney/runbare/releases/download/v0.1.20/runbare-darwin-arm64.tar.gz"
+      sha256 "ec7406f38e3d7f21d87ee402711a61fef7da0b12fdc970d4d5bcb8158e7f349c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tlpinney/runbare/releases/download/v0.1.19/runbare-linux-arm64.tar.gz"
-      sha256 "cc7a9ce4a02f497e916e1e4ed103e03d88dba7e76ee92b215c62ae2edff19801"
+      url "https://github.com/tlpinney/runbare/releases/download/v0.1.20/runbare-linux-arm64.tar.gz"
+      sha256 "0ea5b24bae11ec53f8eeacdd8b64a780141a9934ab850d1913945259c59bf52d"
     end
     on_intel do
-      url "https://github.com/tlpinney/runbare/releases/download/v0.1.19/runbare-linux-amd64.tar.gz"
-      sha256 "9fc7f8ee57c6d8fcdbf093fcc1104fae0c45f339eb9d2663b8d8ac8c78f7248e"
+      url "https://github.com/tlpinney/runbare/releases/download/v0.1.20/runbare-linux-amd64.tar.gz"
+      sha256 "6f8c0e9afd1447c47ec5bc89fea0d300e9a277afa83b208151cd2426b3631794"
     end
   end
 
